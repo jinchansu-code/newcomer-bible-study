@@ -14,6 +14,7 @@ page=f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>새신자 성경공부 {n}강</title>
 <meta name="claude:search" content="휴대폰으로 읽는 소그룹 성경공부 한 과입니다. 여는 이야기, 번호 문단을 돌아가며 읽는 본문, 성경절 카드, 눌러서 펼치는 각주, 나눔 질문과 답을 적는 칸, 오늘의 한 줄과 기도로 이어집니다. 짙은 청록 표지에 펼친 성경 그림이 있는 온라인 교재 페이지입니다.">
+<meta property="og:image" content="https://jinchansu-code.github.io/newcomer-bible-study/og.jpg"><meta property="og:url" content="https://jinchansu-code.github.io/newcomer-bible-study/lesson{n:02d}.html"><meta property="og:type" content="website">
 <meta property="og:title" content="{n}강 {esc(m['title'])}">
 <meta property="og:description" content="{esc(m['lead'])}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
