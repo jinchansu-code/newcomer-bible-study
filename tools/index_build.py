@@ -23,7 +23,7 @@ page=f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>새신자 성경공부</title>
 <meta name="claude:search" content="16강으로 된 새신자 성경공부 온라인 교재의 목차 화면입니다. 네 부분으로 나뉜 강의 목록에서 한 강을 눌러 휴대폰으로 읽고, 읽은 강에는 표시가 붙습니다. 짙은 청록 표지에 펼친 성경 그림이 있습니다.">
-<meta property="og:image" content="https://jinchansu-code.github.io/newcomer-bible-study/s1/og.jpg"><meta property="og:url" content="https://jinchansu-code.github.io/newcomer-bible-study/s1/index.html"><meta property="og:type" content="website">
+<meta property="og:image" content="https://jinchansu-code.github.io/newcomer-bible-study/og.jpg"><meta property="og:url" content="https://jinchansu-code.github.io/newcomer-bible-study/index.html"><meta property="og:type" content="website">
 <meta property="og:title" content="새신자 성경공부 16강">
 <meta property="og:description" content="믿음의 출발부터 천국의 소망까지, 소그룹에서 함께 읽는 16번의 성경공부">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,7 +38,6 @@ page=f'''<!DOCTYPE html>
 .ls a.seen .lt b::after{{content:" · 읽음";font:500 13px "Noto Sans KR";color:var(--acc)}}
 </style></head><body>
 <header class="band"><div class="wrap">
-<a class="home" href="../index.html">← 교재 선택</a>
 <p class="kick">교회 소그룹 함께 읽기 · 16강</p>
 <h1>새신자 성경공부</h1>
 <p class="lead">믿음의 출발에서 천국의 소망까지, 소그룹에서 한 주에 한 강씩 함께 읽습니다. 읽고 싶은 강을 눌러 시작하세요.</p>

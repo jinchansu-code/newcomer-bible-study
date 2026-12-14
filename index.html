@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>새신자 성경공부 교재</title>
-<meta name="claude:search" content="교회 소그룹에서 휴대폰으로 함께 보는 성경공부 온라인 교재 모음의 첫 화면입니다. 처음 신앙을 찾는 분을 위한 16강 과정과, 다른 교회에서 신앙생활을 해 온 분을 위한 15과 과정 가운데 하나를 고릅니다.">
-<meta property="og:image" content="https://jinchansu-code.github.io/newcomer-bible-study/og.jpg"><meta property="og:url" content="https://jinchansu-code.github.io/newcomer-bible-study/"><meta property="og:type" content="website">
-<meta property="og:title" content="새신자 성경공부 교재">
-<meta property="og:description" content="처음 신앙을 찾는 분을 위한 16강, 다른 교회에서 신앙생활을 해 온 분을 위한 15과">
+<title>새신자 성경공부</title>
+<meta name="claude:search" content="16강으로 된 새신자 성경공부 온라인 교재의 목차 화면입니다. 네 부분으로 나뉜 강의 목록에서 한 강을 눌러 휴대폰으로 읽고, 읽은 강에는 표시가 붙습니다. 짙은 청록 표지에 펼친 성경 그림이 있습니다.">
+<meta property="og:image" content="https://jinchansu-code.github.io/newcomer-bible-study/og.jpg"><meta property="og:url" content="https://jinchansu-code.github.io/newcomer-bible-study/index.html"><meta property="og:type" content="website">
+<meta property="og:title" content="새신자 성경공부 16강">
+<meta property="og:description" content="믿음의 출발부터 천국의 소망까지, 소그룹에서 함께 읽는 16번의 성경공부">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -83,16 +83,18 @@ a.home{color:#fff;opacity:.85;font-size:15px;text-decoration:none;justify-self:s
 footer{font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding-top:14px;padding-bottom:40px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:28px 0}
-.pick a{display:grid;gap:6px;border-radius:18px;padding:22px;color:#fff;text-decoration:none;min-height:44px}
-.pick a b{font:700 28px/1.2 "Gowun Batang",serif}.pick a small{font-size:15px;opacity:.9;line-height:1.6}
-.pick a span{justify-self:start;background:rgba(255,255,255,.18);border-radius:99px;padding:2px 12px;font-size:14px;font-weight:700}
-.pick a em{font-style:normal;font-weight:700;margin-top:6px}
+.ls{list-style:none;padding:0;margin:0 0 8px}
+.ls a{display:flex;gap:14px;align-items:flex-start;padding:14px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;min-height:44px}
+.ln{flex:none;width:36px;height:36px;border-radius:50%;background:var(--deep);color:#fff;font:800 15px/36px "Noto Sans KR";text-align:center}
+.ls a.seen .ln{background:var(--acc)}
+.lt b{display:block;font:700 19px/1.4 "Gowun Batang",serif}
+.lt small{display:block;color:var(--soft);font-size:14px;line-height:1.55;margin-top:2px}
+.ls a.seen .lt b::after{content:" · 읽음";font:500 13px "Noto Sans KR";color:var(--acc)}
 </style></head><body>
 <header class="band"><div class="wrap">
-<p class="kick">교회 소그룹 성경공부 · 로그인 없이 휴대폰으로</p>
-<h1>새신자 성경공부 교재</h1>
-<p class="lead">함께 공부할 분에게 맞는 과정을 고르세요.</p>
+<p class="kick">교회 소그룹 함께 읽기 · 16강</p>
+<h1>새신자 성경공부</h1>
+<p class="lead">믿음의 출발에서 천국의 소망까지, 소그룹에서 한 주에 한 강씩 함께 읽습니다. 읽고 싶은 강을 눌러 시작하세요.</p>
 <svg viewBox="0 0 520 210" aria-hidden="true">
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></linearGradient>
 <linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#f4efe2"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
@@ -110,10 +112,14 @@ footer{font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding
 </svg>
 </div></header>
 <main class="band"><div class="wrap">
-<div class="pick">
-<a href="s1/index.html" style="background:#1f4a5a"><span>16강 · 한 강 약 36분</span><b>새신자 성경공부</b><small>처음 신앙을 찾는 분과 함께, 믿음의 출발부터 천국의 소망까지 차근차근 읽습니다.</small><em>16강 목차 보기 →</em></a>
-<a href="s2/index.html" style="background:#2e5b4f"><span>15과 · 한 과 40~50분</span><b>초신자 성경공부</b><small>다른 교회에서 신앙생활을 해 온 분과 함께, 하나님을 알고 교회를 이해하는 빈칸 채우기 교재입니다.</small><em>15과 목차 보기 →</em></a>
-</div>
-<p class="saved">각 교재에서 적은 답은 그 휴대폰에만 저장되고, 다른 사람에게 보이지 않습니다.</p>
+<h2>한 강은 이렇게 진행합니다 <span>약 36분</span></h2>
+<ol class="plan"><li style="flex:3"><b>여는 이야기</b><span>3분</span><small>인도자가 읽고, 짧게 생각을 나눕니다</small></li><li style="flex:20"><b>함께 읽기</b><span>20분</span><small>번호 붙은 문단을 한 사람씩 돌아가며 소리 내어 읽습니다</small></li><li style="flex:10"><b>나눔</b><span>10분</span><small>질문 가운데 2~3개를 골라 이야기합니다</small></li><li style="flex:3"><b>정리와 기도</b><span>3분</span><small>오늘의 한 줄을 함께 읽고 기도합니다</small></li></ol>
+<p class="saved">로그인 없이 볼 수 있습니다. 각 강에서 답을 적는 칸에 쓴 내용은 이 휴대폰에만 저장됩니다.</p>
+<h2>믿음의 출발 <span>1부 · 1–4강</span></h2><ol class="ls"><li><a href="lesson01.html" data-n="1"><span class="ln">1</span><span class="lt"><b>어떻게 예수를 믿으십니까?</b><small>오늘 우리가 함께 찾을 답은 하나입니다. 2천 년 전 예수님을 보지도, 그 목소리를 듣지도 못한 우리가 어떻게 그분을 믿을 수 있을까요?</small></span></a></li><li><a href="lesson02.html" data-n="2"><span class="ln">2</span><span class="lt"><b>성경은 믿을 수 있는 책입니까?</b><small>지난 시간에 우리는 보지 못한 예수님을 성경에서 만난다는 것을 배웠습니다. 그러면 자연스럽게 다음 질문이 생깁니다. 사람이 쓴 책을 어떻게 하나님의 말씀이라고 믿을 수 있을까요? 오늘은 성경이 스스로 내놓는 증거를 직접 확인해 봅니다.</small></span></a></li><li><a href="lesson03.html" data-n="3"><span class="ln">3</span><span class="lt"><b>사람은 왜 믿고 살아야 합니까?</b><small>“믿음은 약한 사람에게나 필요한 것 아닌가요?” 신앙을 가진 사람이라면 한 번쯤 들어 본 말입니다. 오늘은 이 질문에 정직하게 답해 봅니다. 사람은 정말 아무것도 믿지 않고 살 수 있을까요? 그리고 사람은 왜 죽을까요?</small></span></a></li><li><a href="lesson04.html" data-n="4"><span class="ln">4</span><span class="lt"><b>왜 꼭 예수를 믿어야 합니까?</b><small>“좋은 종교도 많은데, 왜 꼭 예수님만이 구원의 길이라고 합니까? 너무 독선적인 것 아닌가요?” 많은 분들이 정직하게 묻는 질문입니다. 오늘은 성경이 이 질문에 내놓는 이유를 차근차근 살펴봅니다.</small></span></a></li></ol><h2>하나님과 예수님 <span>2부 · 5–8강</span></h2><ol class="ls"><li><a href="lesson05.html" data-n="5"><span class="ln">5</span><span class="lt"><b>예수님은 믿을 만한 분입니까?</b><small>지난 시간에 우리는 왜 꼭 예수님이어야 하는지 살펴보았습니다. 그런데 한 가지가 남았습니다. 예수님이 정말 그런 분이라는 것을 무엇으로 확인할 수 있을까요? 오늘은 예수님이 스스로 내놓으신 증거를 따라가 봅니다.</small></span></a></li><li><a href="lesson06.html" data-n="6"><span class="ln">6</span><span class="lt"><b>하나님은 참으로 계십니까?</b><small>“하나님이 있다는 걸 증명해 보세요.” 신앙에 대해 이야기하다 보면 꼭 나오는 말입니다. 오늘은 이 질문을 정직하게 다루어 봅니다. 그리고 하나님이 스스로 알려 주신 이름 ‘여호와’에 어떤 뜻이 담겨 있는지 살펴봅니다.</small></span></a></li><li><a href="lesson07.html" data-n="7"><span class="ln">7</span><span class="lt"><b>하나님은 사랑이십니다</b><small>하나님이 계시다면, 그분은 어떤 분일까요? 성경은 한마디로 “하나님은 사랑이시라”(요일 4:8)고 말합니다. 그런데 구약을 읽다 보면 전쟁과 심판 이야기에 마음이 불편해지기도 합니다. 오늘은 하나님에 대한 오해가 어디서 왔는지, 그리고 그 오해를 푸시려고 하나님이 무엇을 하셨는지 살펴봅니다.</small></span></a></li><li><a href="lesson08.html" data-n="8"><span class="ln">8</span><span class="lt"><b>아버지·아들·성령 하나님</b><small>지난 시간 마지막에 질문 하나를 남겼습니다. 사랑은 혼자서는 할 수 없는데, 세상을 만드시기 전 영원 전부터 하나님은 누구를 사랑하셨을까요? 오늘은 이 질문을 따라 성경이 보여 주는 아버지, 아들, 성령 하나님을 만나 봅니다.</small></span></a></li></ol><h2>구원의 길 <span>3부 · 9–11강</span></h2><ol class="ls"><li><a href="lesson09.html" data-n="9"><span class="ln">9</span><span class="lt"><b>구원은 얻었습니까, 얻을 것입니까? (1)</b><small>“예수를 믿으면 구원을 얻습니다.” 교회에서 가장 많이 듣는 말입니다. 그런데 구원은 이미 받은 것일까요, 아니면 앞으로 받을 것일까요? 성경은 둘 다라고 말합니다. 오늘과 다음 시간, 두 번에 걸쳐 이스라엘의 출애굽 여정을 따라가며 구원의 세 단계를 살펴봅니다. 오늘은 그 첫 단계입니다.</small></span></a></li><li><a href="lesson10.html" data-n="10"><span class="ln">10</span><span class="lt"><b>구원은 얻었습니까, 얻을 것입니까? (2)</b><small>지난 시간에 우리는 이스라엘이 어린 양의 피로 이집트에서 나와 홍해를 건넌 이야기를 통해, 죄의 정죄에서 구원받는 것을 살펴보았습니다. 오늘은 그다음 이야기입니다. 광야에서 이스라엘에게 무슨 일이 있었을까요? 그리고 그들은 어떻게 약속의 땅에 들어갔을까요?</small></span></a></li><li><a href="lesson11.html" data-n="11"><span class="ln">11</span><span class="lt"><b>성령 받은 참된 표는 무엇입니까?</b><small>지난 시간에 우리는 받은 구원을 날마다 지켜 가는 삶을 살펴보았습니다. 그런데 그 삶은 우리 힘만으로는 되지 않습니다. 성령께서 함께하셔야 합니다. 그렇다면 성령을 받았다는 것은 무엇으로 알 수 있을까요? 놀라운 기적일까요, 특별한 체험일까요? 오늘은 성경이 말하는 성령의 참된 표를 찾아봅니다.</small></span></a></li></ol><h2>구원받은 삶과 소망 <span>4부 · 12–16강</span></h2><ol class="ls"><li><a href="lesson12.html" data-n="12"><span class="ln">12</span><span class="lt"><b>구원받은 사람의 속사람</b><small>구원은 믿음으로 받는 선물입니다. 그런데 구원받은 사람은 무엇이 달라질까요? 겉으로 보기에는 예전과 같은 사람인데, 정말 무엇이 바뀌었을까요? 오늘과 다음 시간에는 구원받은 사람에게 나타나는 표를 살펴봅니다. 오늘은 그 첫 번째, 속사람의 변화입니다.</small></span></a></li><li><a href="lesson13.html" data-n="13"><span class="ln">13</span><span class="lt"><b>구원받은 사람의 표</b><small>지난 시간에는 구원받은 사람의 속사람이 어떻게 달라지는지 살펴보았습니다. 오늘은 하나님이 구원받은 백성에게 주신 눈에 보이는 표를 살펴봅니다. 침례, 발 씻는 예식과 성만찬, 그리고 안식일입니다.</small></span></a></li><li><a href="lesson14.html" data-n="14"><span class="ln">14</span><span class="lt"><b>사람은 죽으면 어떻게 됩니까?</b><small>누구나 한 번은 사랑하는 사람을 떠나보내고, 언젠가는 스스로 그 길을 갑니다. 사람은 죽으면 어떻게 될까요? 바로 천국이나 지옥에 갈까요? 구원받은 사람은 언제 예수님과 함께 있게 될까요? 오늘은 이 질문을 성경에 직접 물어봅니다.</small></span></a></li><li><a href="lesson15.html" data-n="15"><span class="ln">15</span><span class="lt"><b>언제 예수님과 함께 있게 됩니까?</b><small>지난 시간에 우리는 사람이 죽으면 예수님이 다시 오실 때까지 잠자고 있다는 것을 배웠습니다. 그러면 성경이 말하는 지옥은 무엇일까요? 하나님은 정말 악인을 영원히 불 속에서 고통받게 하실까요? 그리고 예수님은 어떻게 다시 오실까요? 오늘은 이 질문들을 함께 살펴봅니다.</small></span></a></li><li><a href="lesson16.html" data-n="16"><span class="ln">16</span><span class="lt"><b>천국은 실제입니까?</b><small>마지막 시간입니다. 지난 열다섯 번의 공부 동안 우리는 믿음의 근거와 하나님, 구원의 길, 그리고 다시 오실 예수님을 함께 살펴보았습니다. 그 모든 이야기가 향하는 곳이 있습니다. 바로 하나님의 나라, 천국입니다. 그런데 천국은 정말 있을까요? 구름 위 어딘가의 막연한 곳일까요, 아니면 실제로 있는 곳일까요?</small></span></a></li></ol>
 </div></main>
+<footer class="band"><div class="wrap">이 교재는 김명호, 『왜 꼭 예수를 믿어야 합니까?』(삼육대학교 케루빔 총서 16, 2001)를 바탕으로 새로 쓴 것입니다. 성경은 개역개정판으로 인용했습니다.</div></footer>
+<script>{
+let v=[];try{v=JSON.parse(localStorage.getItem('sbs-visited')||'[]')}catch(e){}
+for(const a of document.querySelectorAll('.ls a'))if(v.includes(+a.dataset.n))a.classList.add('seen');
+}</script>
 </body></html>
